@@ -1,0 +1,3 @@
+# Runtime deps for the Windows worker (installed into runtime/win-x64/python by setup/setup_win.ps1)
+onnxruntime-directml==1.22.0
+numpy==2.2.6

@@ -1,0 +1,69 @@
+{
+ "version": 1,
+ "models": {
+  "facen.onnx": {
+   "size": 10517703,
+   "sha256": "553ed137f4ed8e9e8028a7269d5fdd7e74060dd9035dbe947457979bfd514130"
+  },
+  "yolo11l-pose.onnx": {
+   "size": 104984708,
+   "sha256": "9abca922152244bc211f3a5357d60adc64005c16c6e8cabfbe023a42fb8d3d0f"
+  },
+  "yolo11l-v.onnx": {
+   "size": 101606540,
+   "sha256": "954a2e4e1377a9f43d889b6129f0b52d6408774cb2d3c43d52a596e147a3a96e"
+  },
+  "yolo11l.onnx": {
+   "size": 101693919,
+   "sha256": "7ea75945aaa8613b3cb1e90a9ac0a067e86a7d894f6753c343c2acd4b2035b6f"
+  },
+  "yolo11m-pose.onnx": {
+   "size": 83855892,
+   "sha256": "9a5bbb9a94ccd8051a7d56969e5604d01930c6783d61eb15aa9502ea7c7c6271"
+  },
+  "yolo11m-v.onnx": {
+   "size": 80376270,
+   "sha256": "4dc2d4393e6f0f3598dbc0cb5d924e33f9c220f2f9d12e097fc4f1d4c0b7d049"
+  },
+  "yolo11m.onnx": {
+   "size": 80616665,
+   "sha256": "44fc1e1a52584a07f10daa30d0dd73dac43377be8f2358b95558d59ebacb0540"
+  },
+  "yolo11n-pose.onnx": {
+   "size": 11675630,
+   "sha256": "46b7352391849760c3441b6ce928af8d5c0d0bad432ad85dbcad74452d84d3d4"
+  },
+  "yolo11n-v.onnx": {
+   "size": 10538741,
+   "sha256": "9a174beca7298207ef9e125bd1760f472a09190368b74dfae213d14a8c749ce5"
+  },
+  "yolo11n.onnx": {
+   "size": 10693624,
+   "sha256": "4eeb37ffcc5b197edb598ab3b584e683a30ca1d2dbbfa2f79e88d4e788c5bf4b"
+  },
+  "yolo11s-pose.onnx": {
+   "size": 39886037,
+   "sha256": "39102737f88892503cd98ffbc65c823c59c87bad26461fb90b6292a480a7934b"
+  },
+  "yolo11s-v.onnx": {
+   "size": 37903263,
+   "sha256": "4a9d799dcd835accf0041b52eef05a31d6a2b11b41940d790f73c5cda5076625"
+  },
+  "yolo11s.onnx": {
+   "size": 38003712,
+   "sha256": "3a9fa2ddff5fe1d53af0c232dee6c216de8d3d75a67b125e996813bdab6fcbfd"
+  },
+  "yolo11x-pose.onnx": {
+   "size": 235407510,
+   "sha256": "55caa889aca9c8b602a817924a47825151833213146775da08a7e68a42f38c3e"
+  },
+  "yolo11x-v.onnx": {
+   "size": 227655554,
+   "sha256": "db781d02856ba25ec31a8be04c0eb50bb37ec2a1e4892af354a3d5ff26fff688"
+  },
+  "yolo11x.onnx": {
+   "size": 227979952,
+   "sha256": "7836eb3941ca62cfbce5a740338fbddc7ce579d486b50226f733e23891645c04"
+  }
+ }
+}

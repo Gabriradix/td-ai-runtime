@@ -1,0 +1,2 @@
+# Dev/test-only extras (tests/fake_td.py --draw). Not needed by the worker.
+pillow==11.3.0

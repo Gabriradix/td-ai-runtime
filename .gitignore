@@ -1,0 +1,13 @@
+# created by setup/setup_*.{ps1,sh} or at run time
+runtime/
+logs/
+__pycache__/
+# models are release assets (Install page > Download Models), not repo files
+models/*.onnx
+models/*.part
+# local test material / outputs
+tests/*.log
+tests/out*.png
+tests/sample_frame*
+# superseded exports
+td/ai_runtime*.tox
